@@ -19,7 +19,7 @@ $25 other (pp towel, diapers, cleaning products, etc)
 ### Ground beef 
 meals: 2lbs $8=2 meals
 
-**salisbury steak **  [http://allrecipes.com/recipe/73124/slow-cooker-salisbury-steak/](http://allrecipes.com/recipe/73124/slow-cooker-salisbury-steak/) ground beef, dry onion soup, bread crumbs, milk, flour, cream of chicken, dry au jus mix or drippings from cooked meat (corn or potatoe on side)
+**salisbury steak**  [http://allrecipes.com/recipe/73124/slow-cooker-salisbury-steak/](http://allrecipes.com/recipe/73124/slow-cooker-salisbury-steak/) ground beef, dry onion soup, bread crumbs, milk, flour, cream of chicken, dry au jus mix or drippings from cooked meat (corn or potatoe on side)
 
 **meatloaf** egg, onion, milk, bread crumbs, ketchup or tomatoe paste, mustard, parsley or thyme (corn or potate on side)
 
